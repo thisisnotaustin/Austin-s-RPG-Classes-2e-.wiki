@@ -1,11 +1,15 @@
 # 2e Patch 1
 
 ## Druids
-+ Druids gain 10 reputation by accepting the class and lose 10 reputation for renouncing it. This keeps Druids in new worlds from starting at zero reputation right off the bat.
-
-## Fixes
+* Druids gain 10 reputation by accepting the class and lose 10 reputation for renouncing it. This keeps Druids in new worlds from starting at zero reputation right off the bat.
 * Positive and negative Druid reputation effects now occur at the correct thresholds.
 Lutes no longer duplicate themselves when used in survival mode.
+
+## Swashbucklers
+* Swashbucklers now get Strength I and Haste I when holding a golden axe.
+* Swashbucklers now get Haste II when holding a golden hoe.
+
+## Warlocks
 * Warlocks now must be within range of a conduit and underwater to be able to craft elytra.
 
 ***
