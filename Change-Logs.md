@@ -12,6 +12,12 @@ Lutes no longer duplicate themselves when used in survival mode.
 ## Warlocks
 * Warlocks now must be within range of a conduit and underwater to be able to craft elytra.
 
+## Lutes
+* Lutes no longer duplicate themselves when used in survival mode.
+
+## Misc.
+* The function `ab_classes:give/enchiridion` is now spelled correctly.
+
 ***
 # 2e
 
