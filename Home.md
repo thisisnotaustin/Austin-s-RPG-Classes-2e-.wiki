@@ -1,6 +1,2 @@
-* Overview
-* Classes
-* Multi-classing
-* Wandering Trader's Books
-* Debug Commands
-* Known Bugs
+* [Main Page](https://datapackcenter.com/resources/austins-rpg-classes.35/)
+* Change Logs
