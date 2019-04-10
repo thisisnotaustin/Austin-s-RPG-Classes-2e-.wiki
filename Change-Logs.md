@@ -17,6 +17,10 @@ Lutes no longer duplicate themselves when used in survival mode.
 
 ## Misc.
 * The function `ab_classes:give/enchiridion` is now spelled correctly.
+* Fang traps and rope traps now have the chance to generate in chests in desert temples, jungle temples, dungeons, and strongholds.
+* The wandering trader will not generate with books as its sixth trade if there are no players with classes within 100 blocks.
+* Rope traps and fang traps are now instances of `minecraft:armor_stand` instead of `minecraft:ghast_spawn_egg`.
+* Removed unused functions and structure files.
 
 ***
 # 2e
