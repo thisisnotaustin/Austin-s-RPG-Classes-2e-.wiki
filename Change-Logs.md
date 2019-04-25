@@ -1,3 +1,8 @@
+# 2e Patch 4
+
+## Artificing
+* The Respiration and Aqua Affinity enchantments are no longer broken.
+
 # 2e Patch 3
 
 ## Books
