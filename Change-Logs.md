@@ -1,3 +1,12 @@
+# 2e Patch 3
+
+## Books
+* Fixed the Enchiridion and Artificing Parts books displaying the wrong component for the Fortune enchantment
+* All books updated to 2.3e, even books that didn't change.
+
+## Forging
+* Fixed forging never working in the rain, although it still might fail if the items are on the border between two blocks.
+
 # 2e Patch 1
 
 ## Druids
